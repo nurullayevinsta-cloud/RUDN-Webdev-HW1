@@ -1,0 +1,43 @@
+body {
+  background-color: #f9f9f9;
+  font-family: "Montserrat", sans-serif;
+  margin: 0;
+}
+
+.product-list-wrapper {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1924px;
+  padding-bottom: 20px;
+  padding-left: 300px;
+  padding-right: 300px;
+  padding-top: 20px;
+  box-sizing: border-box;
+}
+
+@media screen and (max-width: 1724px) {
+  .product-list-wrapper {
+    padding-bottom: 15px;
+    padding-left: 85px;
+    padding-right: 85px;
+    padding-top: 15px;
+  }
+}
+
+@media screen and (max-width: 1524px) {
+  .product-list-wrapper {
+    padding-bottom: 10px;
+    padding-left: 65px;
+    padding-right: 65px;
+    padding-top: 10px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .product-list-wrapper {
+    padding: 30px;
+  }
+}

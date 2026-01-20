@@ -1,0 +1,61 @@
+.topBar {
+  background: #081130;
+  width: 100%;
+  color: #ffffff;
+}
+
+.wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  padding-top: 32px;
+  padding-bottom: 21px;
+  padding-left: 0;
+  padding-right: 0;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.rightSection {
+  flex-direction: row;
+  display: flex;
+  gap: 70px;
+  align-items: center;
+  justify-content: center;
+}
+
+.shopName {
+  font-size: 21px;
+  font-weight: 500;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.43;
+}
+
+.location {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.phoneSection {
+  flex-direction: column;
+  display: flex;
+  align-items: flex-end;
+}
+
+.phoneNumber {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.52;
+  text-decoration: none;
+}
+
+.workHours {
+  color: #fff;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.5;
+}
